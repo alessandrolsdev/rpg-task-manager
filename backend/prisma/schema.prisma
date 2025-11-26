@@ -1,0 +1,27 @@
+// prisma/schema.prisma
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+enum Difficulty {
+  EASY
+  MEDIUM
+  HARD
+}
+
+model Task {
+  id          String     @id @default(uuid())
+  title       String
+  difficulty  Difficulty
+  xpReward    Int
+  isCompleted Boolean    @default(false)
+  createdAt   DateTime   @default(now())
+  category    String     @default("WORK")
+}
+
+// Futuramente podemos adicionar o model User aqui

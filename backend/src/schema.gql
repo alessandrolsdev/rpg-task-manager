@@ -1,0 +1,27 @@
+# ------------------------------------------------------
+# THIS FILE WAS AUTOMATICALLY GENERATED (DO NOT MODIFY)
+# ------------------------------------------------------
+
+input CreateTaskInput {
+  category: String!
+  difficulty: String!
+  title: String!
+}
+
+type Mutation {
+  createTask(createTaskInput: CreateTaskInput!): Task!
+  toggleTask(id: String!): Task!
+}
+
+type Query {
+  tasks: [Task!]!
+}
+
+type Task {
+  category: String!
+  difficulty: String!
+  id: ID!
+  isCompleted: Boolean!
+  title: String!
+  xpReward: Int!
+}
