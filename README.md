@@ -18,7 +18,7 @@ O **RPG Task Manager** é uma aplicação Fullstack que combina a gestão de tar
 ## 📸 Preview
 
 <p align="center">
-  <img src="backend/print.png" alt="RPG Task Manager Interface" width="100%" style="border-radius: 10px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
+  <img src="./assets/preview.png" alt="RPG Task Manager Interface" width="100%" style="border-radius: 10px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
 </p>
 
 ---
