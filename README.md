@@ -81,7 +81,7 @@ Siga estes passos para rodar o projeto localmente em minutos.
 
 ```bash
 # Clone o repositório
-git clone https://github.com/seu-usuario/rpg-task-manager.git
+git clone https://github.com/alessandrolsdev/rpg-task-manager.git
 cd rpg-task-manager
 
 # Suba os containers (Postgres & Redis)
