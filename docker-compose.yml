@@ -1,0 +1,50 @@
+version: '3.8'
+
+services:
+  # --- O MODEL (Banco de Dados) ---
+  postgres:
+    image: postgres:15-alpine
+    container_name: rpg_postgres
+    environment:
+      POSTGRES_USER: rpg_admin
+      POSTGRES_PASSWORD: rpg_password
+      POSTGRES_DB: rpg_database
+    ports:
+      - "5433:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    networks:
+      - rpg_network
+
+  # --- GERENCIADOR DE FILAS (Redis) ---
+  redis:
+    image: redis:7-alpine
+    container_name: rpg_redis
+    ports:
+      - "6379:6379"
+    volumes:
+      - redis_data:/data
+    networks:
+      - rpg_network
+
+  # --- VISUALIZADOR DO BANCO (Opcional, mas útil) ---
+  pgadmin:
+    image: dpage/pgadmin4
+    container_name: rpg_pgadmin
+    environment:
+      PGADMIN_DEFAULT_EMAIL: admin@admin.com
+      PGADMIN_DEFAULT_PASSWORD: admin
+    ports:
+      - "5050:80"
+    depends_on:
+      - postgres
+    networks:
+      - rpg_network
+
+volumes:
+  postgres_data:
+  redis_data:
+
+networks:
+  rpg_network:
+    driver: bridge
