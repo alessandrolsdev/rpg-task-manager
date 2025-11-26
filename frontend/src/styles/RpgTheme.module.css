@@ -1,14 +1,21 @@
 /* Container Principal - Centraliza tudo na tela */
+/**
+ * Módulo de Estilos do Tema RPG.
+ * Contém classes para componentes específicos da UI gamificada (cards, badges, inputs).
+ * Utiliza CSS Modules para escopo local e evitar conflitos.
+ */
 .rpgContainer {
   min-height: 100vh;
   width: 100%;
-  background-color: #0f172a; /* Azul escuro fundo */
-  background-image: 
+  background-color: #0f172a;
+  /* Azul escuro fundo */
+  background-image:
     radial-gradient(circle at 50% 0%, rgba(88, 28, 135, 0.4) 0%, transparent 60%),
     radial-gradient(circle at 100% 100%, rgba(16, 185, 129, 0.2) 0%, transparent 50%);
   display: flex;
   flex-direction: column;
-  align-items: center; /* Centraliza horizontalmente */
+  align-items: center;
+  /* Centraliza horizontalmente */
   padding: 40px 20px;
   box-sizing: border-box;
   font-family: 'Inter', sans-serif;
@@ -18,7 +25,8 @@
 /* O Cartão de Vidro */
 .glassCard {
   width: 100%;
-  max-width: 600px; /* Limita a largura para não esticar demais */
+  max-width: 600px;
+  /* Limita a largura para não esticar demais */
   background: rgba(30, 41, 59, 0.6);
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
@@ -51,7 +59,7 @@
   align-items: center;
   justify-content: center;
   box-shadow: 0 0 20px rgba(124, 58, 237, 0.5);
-  border: 2px solid rgba(255,255,255,0.1);
+  border: 2px solid rgba(255, 255, 255, 0.1);
 }
 
 .xpBarContainer {
@@ -60,7 +68,7 @@
   border-radius: 6px;
   overflow: hidden;
   margin-top: 10px;
-  border: 1px solid rgba(255,255,255,0.05);
+  border: 1px solid rgba(255, 255, 255, 0.05);
 }
 
 .xpBarFill {
@@ -121,6 +129,20 @@
   letter-spacing: 0.5px;
 }
 
-.easy { background: rgba(16, 185, 129, 0.15); color: #34d399; border: 1px solid rgba(16, 185, 129, 0.2); }
-.medium { background: rgba(59, 130, 246, 0.15); color: #60a5fa; border: 1px solid rgba(59, 130, 246, 0.2); }
-.hard { background: rgba(244, 63, 94, 0.15); color: #fb7185; border: 1px solid rgba(244, 63, 94, 0.2); }
+.easy {
+  background: rgba(16, 185, 129, 0.15);
+  color: #34d399;
+  border: 1px solid rgba(16, 185, 129, 0.2);
+}
+
+.medium {
+  background: rgba(59, 130, 246, 0.15);
+  color: #60a5fa;
+  border: 1px solid rgba(59, 130, 246, 0.2);
+}
+
+.hard {
+  background: rgba(244, 63, 94, 0.15);
+  color: #fb7185;
+  border: 1px solid rgba(244, 63, 94, 0.2);
+}
