@@ -74,7 +74,7 @@ graph TD
 Siga estes passos para rodar o projeto localmente em minutos.
 
 ### Pré-requisitos
-- Node.js (v18+)
+- Node.js 20.19 ou superior
 - Docker & Docker Compose
 
 ### 1. Clonar e Configurar Infraestrutura
@@ -96,8 +96,11 @@ cd backend
 # Instalar dependências
 npm install
 
-# Gerar migrações do banco de dados
-npx prisma migrate dev --name init
+# Apontar para o Postgres do docker-compose (porta 5433)
+echo 'DATABASE_URL="postgresql://rpg_admin:rpg_password@localhost:5433/rpg_database"' > .env
+
+# Aplicar as migrações do banco de dados
+npx prisma migrate dev
 
 # Iniciar servidor (Porta 3000)
 npm run start:dev
